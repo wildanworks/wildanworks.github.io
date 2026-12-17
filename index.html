@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Portofolio Wildan — content, komunikasi, jurnalistik, dan visual storytelling.">
+  <title>Wildan — Portfolio</title>
+  <style>
+    :root{--ink:#172033;--muted:#657086;--blue:#2864dc;--teal:#16a6a0;--paper:#f5f7fb;--line:#e3e8f1;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    header{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:850;font-size:1.45rem;letter-spacing:-1px}.brand span{color:var(--blue)}
+    nav{display:flex;gap:26px;color:var(--muted);font-size:.94rem}nav a:hover{color:var(--blue)}
+    .hero{padding:65px 0 80px;display:grid;grid-template-columns:1fr .8fr;gap:55px;align-items:center}
+    .eyebrow{color:var(--blue);font-size:.8rem;letter-spacing:.18em;font-weight:800;text-transform:uppercase}
+    h1{font-size:clamp(3rem,7vw,5.7rem);line-height:.98;letter-spacing:-.065em;margin:18px 0}
+    h1 span{background:linear-gradient(100deg,var(--blue),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .role{font-size:1.25rem;font-weight:650;margin:20px 0 12px}.intro{color:var(--muted);max-width:570px;font-size:1.05rem}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:12px 19px;border-radius:12px;font-weight:700;border:1px solid var(--blue);display:inline-block}.primary{background:var(--blue);color:white}.secondary{color:var(--blue);background:white}
+    .portrait{min-height:390px;border-radius:30px;background:linear-gradient(145deg,#dce8ff,#eef8f7);border:8px solid white;box-shadow:18px 18px 0 #d4e0f8;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .portrait:before,.portrait:after{content:"";position:absolute;border:1px solid #b8cafa;border-radius:50%;width:310px;height:310px}.portrait:after{width:220px;height:220px}
+    .portrait img{position:relative;z-index:1;width:100%;height:100%;min-height:390px;object-fit:cover;object-position:center top;display:block}
+    section{padding:65px 0}.section-top{margin-bottom:28px}.kicker{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.15em;font-size:.75rem}
+    h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.045em;line-height:1.1;margin:8px 0 12px}.sub{color:var(--muted);max-width:650px;margin:0}
+    .about-grid,.experience-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel,.card{background:white;border:1px solid var(--line);border-radius:20px;padding:25px}
+    .panel p{color:var(--muted);margin-bottom:0}.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.tag{background:#edf3ff;color:#3159a5;border-radius:99px;padding:7px 12px;font-size:.85rem;font-weight:650}
+    .job{border-left:3px solid var(--blue);padding:3px 0 3px 18px}.job+.job{margin-top:25px}.job h3{margin:0;font-size:1.12rem}.job .meta{color:var(--muted);font-size:.9rem}.job p{color:var(--muted);margin:8px 0 0}
+    .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.work{padding:0;overflow:hidden}.thumb{height:155px;background:linear-gradient(135deg,#dce8ff,#d8f1ed);display:flex;align-items:center;justify-content:center;color:#2864dc;font-weight:850;font-size:1.4rem}.work:nth-child(2) .thumb{background:linear-gradient(135deg,#f2e7db,#f8f1e9);color:#8c5d35}.work:nth-child(3) .thumb{background:linear-gradient(135deg,#e6e5fa,#f3e9f4);color:#6657a6}.work-body{padding:19px}.work-body p{margin:7px 0 0;color:var(--muted);font-size:.92rem}
+    .contact{background:#17243d;color:white;border-radius:28px;padding:38px}.contact p{color:#c5cee0}.contact .btn{border-color:white}.contact .secondary{color:#17243d}
+    footer{padding:28px 0;color:var(--muted);font-size:.88rem;text-align:center}
+    @media(max-width:760px){nav{gap:13px;font-size:.8rem}.hero{grid-template-columns:1fr;gap:35px;padding:42px 0 60px}.portrait{min-height:300px;grid-row:1}.portrait img{min-height:300px}.about-grid,.experience-grid{grid-template-columns:1fr}.work-grid{grid-template-columns:1fr}.thumb{height:130px}section{padding:48px 0}}
+    @media(max-width:430px){.wrap{width:min(100% - 30px,1080px)}header{height:66px}nav{gap:10px}nav a{font-size:.73rem}.brand{font-size:1.2rem}.portrait{min-height:260px}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#home">W<span>.</span></a>
+    <nav aria-label="Navigasi utama">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Works</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div>
+        <div class="eyebrow">Hello, I'm</div>
+        <h1>Wildan<span>.</span></h1>
+        <div class="role">Communication &amp; Creative Professional</div>
+        <p class="intro">Communication graduate with a Broadcasting background and experience in content production, social media, journalism, and visual storytelling.</p>
+        <div class="actions">
+          <a class="btn primary" href="#work">Explore My Work</a>
+          <a class="btn secondary" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+      <div class="portrait" aria-label="Foto profil Wildan"><img src="wildan-profile-gray.jpg" alt="Foto profil Wildan"></div>
+    </section>
+
+    <section class="wrap" id="about">
+      <div class="section-top"><div class="kicker">A little about me</div><h2>About Me</h2><p class="sub">A communicator who enjoys turning ideas and information into clear, engaging stories.</p></div>
+      <div class="about-grid">
+        <div class="panel">
+          <h3>My Background</h3>
+          <p>S1 Ilmu Komunikasi, konsentrasi Broadcasting. Tertarik pada proses kreatif dari riset dan perencanaan konten hingga produksi dan publikasi.</p>
+        </div>
+        <div class="panel">
+          <h3>What I Do</h3>
+          <p>Produksi konten digital, penulisan naskah dan caption, pengelolaan media sosial, fotografi, serta editing video.</p>
+          <div class="tags"><span class="tag">Content Planning</span><span class="tag">Copywriting</span><span class="tag">Photography</span><span class="tag">Video Editing</span><span class="tag">Social Media</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="experience">
+      <div class="section-top"><div class="kicker">Where I've contributed</div><h2>Experience</h2></div>
+      <div class="panel">
+        <div class="job"><h3>Social Media &amp; Content Creator — Holopis</h3><div class="meta">MagangHub Kemnaker · 2026–2027</div><p>Terlibat dalam produksi konten berita digital, video viral, news alert, carousel, serta peliputan dan dokumentasi kegiatan.</p></div>
+        <div class="job"><h3>Content Creator — Kopimu Project</h3><div class="meta">Mei 2025–sekarang</div><p>Mengembangkan konten produk dan edukasi seputar kopi untuk media sosial, termasuk ide konten, caption, pengambilan gambar, dan editing.</p></div>
+        <div class="job"><h3>Content Writer — Gudskul Ekosistem</h3><div class="meta">Experience</div><p>Pengalaman penulisan konten. Detail proyek dan periode dapat ditambahkan pada pembaruan berikutnya.</p></div>
+      </div>
+    </section>
+
+    <section class="wrap" id="work">
+      <div class="section-top"><div class="kicker">Selected projects</div><h2>Featured Works</h2><p class="sub">Bagian ini disiapkan untuk menampilkan karya terbaik. Ganti kotak contoh dengan thumbnail dan tautan karya asli lu.</p></div>
+      <div class="work-grid">
+        <article class="card work"><div class="thumb">NEWS &amp; JOURNALISM</div><div class="work-body"><h3>News Content</h3><p>Naskah berita, news alert, dan video jurnalistik.</p></div></article>
+        <article class="card work"><div class="thumb">SOCIAL MEDIA</div><div class="work-body"><h3>Social Media Content</h3><p>Konten produk, edukasi, dan kampanye digital.</p></div></article>
+        <article class="card work"><div class="thumb">VISUAL STORY</div><div class="work-body"><h3>Photography &amp; Video</h3><p>Dokumentasi, fotografi, dan visual storytelling.</p></div></article>
+      </div>
+    </section>
+
+    <section class="wrap" id="contact">
+      <div class="contact">
+        <div class="kicker" style="color:#9dbaff">Let's connect</div>
+        <h2>Have a project in mind?</h2>
+        <p>Feel free to reach out for collaboration or professional opportunities.</p>
+        <div class="actions">
+          <!-- Ganti # dengan URL LinkedIn dan email lu -->
+          <a class="btn secondary" href="mailto:EMAIL-LU">Email Me</a>
+          <a class="btn" href="LINKEDIN-LU" style="color:white">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Wildan. Built with purpose.</footer>
+</body>
+</html>
