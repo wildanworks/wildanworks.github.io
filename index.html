@@ -1,108 +1,156 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f5f7fb">
-  <meta name="description" content="Portofolio Wildan — content, komunikasi, jurnalistik, dan visual storytelling.">
-  <title>Wildan — Portfolio</title>
-  <style>
-    :root{--ink:#172033;--muted:#657086;--blue:#2864dc;--teal:#16a6a0;--paper:#f5f7fb;--line:#e3e8f1;--white:#fff}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-    header{height:76px;display:flex;align-items:center;justify-content:space-between}
-    .brand{font-weight:850;font-size:1.45rem;letter-spacing:-1px}.brand span{color:var(--blue)}
-    nav{display:flex;gap:26px;color:var(--muted);font-size:.94rem}nav a:hover{color:var(--blue)}
-    .hero{padding:65px 0 80px;display:grid;grid-template-columns:1fr .8fr;gap:55px;align-items:center}
-    .eyebrow{color:var(--blue);font-size:.8rem;letter-spacing:.18em;font-weight:800;text-transform:uppercase}
-    h1{font-size:clamp(3rem,7vw,5.7rem);line-height:.98;letter-spacing:-.065em;margin:18px 0}
-    h1 span{background:linear-gradient(100deg,var(--blue),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
-    .role{font-size:1.25rem;font-weight:650;margin:20px 0 12px}.intro{color:var(--muted);max-width:570px;font-size:1.05rem}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:12px 19px;border-radius:12px;font-weight:700;border:1px solid var(--blue);display:inline-block}.primary{background:var(--blue);color:white}.secondary{color:var(--blue);background:white}
-    .portrait{min-height:390px;border-radius:30px;background:linear-gradient(145deg,#dce8ff,#eef8f7);border:8px solid white;box-shadow:18px 18px 0 #d4e0f8;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-    .portrait:before,.portrait:after{content:"";position:absolute;border:1px solid #b8cafa;border-radius:50%;width:310px;height:310px}.portrait:after{width:220px;height:220px}
-    .portrait img{position:relative;z-index:1;width:100%;height:100%;min-height:390px;object-fit:cover;object-position:center top;display:block}
-    section{padding:65px 0}.section-top{margin-bottom:28px}.kicker{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.15em;font-size:.75rem}
-    h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.045em;line-height:1.1;margin:8px 0 12px}.sub{color:var(--muted);max-width:650px;margin:0}
-    .about-grid,.experience-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel,.card{background:white;border:1px solid var(--line);border-radius:20px;padding:25px}
-    .panel p{color:var(--muted);margin-bottom:0}.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.tag{background:#edf3ff;color:#3159a5;border-radius:99px;padding:7px 12px;font-size:.85rem;font-weight:650}
-    .job{border-left:3px solid var(--blue);padding:3px 0 3px 18px}.job+.job{margin-top:25px}.job h3{margin:0;font-size:1.12rem}.job .meta{color:var(--muted);font-size:.9rem}.job p{color:var(--muted);margin:8px 0 0}
-    .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.work{padding:0;overflow:hidden}.thumb{height:155px;background:linear-gradient(135deg,#dce8ff,#d8f1ed);display:flex;align-items:center;justify-content:center;color:#2864dc;font-weight:850;font-size:1.4rem}.work:nth-child(2) .thumb{background:linear-gradient(135deg,#f2e7db,#f8f1e9);color:#8c5d35}.work:nth-child(3) .thumb{background:linear-gradient(135deg,#e6e5fa,#f3e9f4);color:#6657a6}.work-body{padding:19px}.work-body p{margin:7px 0 0;color:var(--muted);font-size:.92rem}
-    .contact{background:#17243d;color:white;border-radius:28px;padding:38px}.contact p{color:#c5cee0}.contact .btn{border-color:white}.contact .secondary{color:#17243d}
-    footer{padding:28px 0;color:var(--muted);font-size:.88rem;text-align:center}
-    @media(max-width:760px){nav{gap:13px;font-size:.8rem}.hero{grid-template-columns:1fr;gap:35px;padding:42px 0 60px}.portrait{min-height:300px;grid-row:1}.portrait img{min-height:300px}.about-grid,.experience-grid{grid-template-columns:1fr}.work-grid{grid-template-columns:1fr}.thumb{height:130px}section{padding:48px 0}}
-    @media(max-width:430px){.wrap{width:min(100% - 30px,1080px)}header{height:66px}nav{gap:10px}nav a{font-size:.73rem}.brand{font-size:1.2rem}.portrait{min-height:260px}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4f7ff">
+<meta name="description" content="Wildani — Content Creator & Social Media.">
+<title>Wildani | Portfolio</title>
+<style>
+:root{--ink:#151d35;--muted:#58627a;--blue:#3678df;--blue2:#9ec4ff;--paper:#f4f7ff;--white:#fff;--line:#e6ebf5}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;color:var(--ink);background:#fff;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10;background:rgba(255,255,255,.88);backdrop-filter:blur(14px)}
+.brand{font-size:1.55rem;font-weight:900;letter-spacing:-1.5px}.brand span{color:var(--blue)}
+nav{display:flex;align-items:center;gap:34px;font-size:.94rem;font-weight:600;color:#333d55}
+nav a{padding:8px 0;border-bottom:2px solid transparent}nav a:hover,nav a.active{color:var(--blue);border-color:var(--blue)}
+.hero{min-height:500px;display:grid;grid-template-columns:1fr .92fr;align-items:center;gap:25px;position:relative;overflow:hidden;background:linear-gradient(115deg,#f7f9ff 0%,#edf4ff 100%);width:100%;padding:45px max(calc((100% - 1120px)/2),24px) 0}
+.hero:before{content:"";position:absolute;width:610px;height:610px;border:1px solid #b9d4ff;border-radius:50%;right:-70px;bottom:-340px;box-shadow:0 0 0 45px rgba(158,196,255,.12),0 0 0 95px rgba(158,196,255,.09)}
+.hero-copy{position:relative;z-index:2;padding:28px 0 65px}
+.hello{font-size:2.25rem;font-weight:750;letter-spacing:-1.5px;line-height:1.1}
+h1{font-size:clamp(4.2rem,8vw,6.6rem);line-height:.98;letter-spacing:-.075em;margin:4px 0 12px;font-weight:900}
+.role{font-size:1.12rem;font-weight:600;letter-spacing:.01em}.role span{color:var(--blue);padding:0 7px}
+.intro{font-size:1.08rem;color:var(--muted);max-width:470px;margin:22px 0 28px}
+.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border-radius:999px;border:1.5px solid var(--ink);font-size:.94rem;font-weight:700;transition:.2s}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:white;box-shadow:0 8px 20px #3678df30}.btn:hover{transform:translateY(-2px)}
+.hero-photo{align-self:end;justify-self:center;position:relative;z-index:1;width:min(100%,460px);height:460px;display:flex;align-items:end;justify-content:center}
+.hero-photo img{height:100%;width:100%;object-fit:contain;object-position:center bottom;mix-blend-mode:multiply}
+section{padding:66px 0}.section-title{font-size:2rem;line-height:1.15;letter-spacing:-1.1px;margin:0 0 25px;font-weight:850}
+.section-title:after{content:"";display:block;width:66px;height:3px;background:var(--blue);margin-top:9px;border-radius:4px}
+.about-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:45px;align-items:center}
+.about-copy{font-size:1.05rem;color:var(--muted);max-width:620px;margin:0}
+.quick-info{border-left:1px solid var(--line);padding:4px 0 4px 35px;display:grid;gap:17px}
+.info{display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:center;color:var(--muted);font-size:.98rem}
+.info .ico{font-size:1.25rem;color:var(--ink);text-align:center}.info a{color:#245bb5;text-decoration:underline;text-underline-offset:3px}
+.education-strip{margin-top:34px;padding:22px 25px;border-radius:18px;background:#f4f7ff;border:1px solid #e7edf9;display:flex;justify-content:space-between;gap:18px;align-items:center}
+.education-strip h3{margin:0 0 4px;font-size:1.03rem}.education-strip p{margin:0;color:var(--muted);font-size:.93rem}.edu-score{font-weight:850;color:var(--blue);white-space:nowrap;font-size:1.1rem}
+.experience{background:#fff}
+.exp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.exp-card{background:#f4f6fc;border:1px solid #edf0f7;border-radius:17px;padding:22px;min-height:205px;transition:.2s}
+.exp-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #1a2a5010}
+.exp-head{display:flex;align-items:flex-start;gap:13px;margin-bottom:14px}
+.exp-mark{width:42px;height:42px;flex:0 0 42px;border-radius:12px;background:#e3edff;color:var(--blue);display:grid;place-items:center;font-size:1.15rem;font-weight:900}
+.exp-card h3{font-size:1.04rem;line-height:1.2;margin:2px 0 4px}.position{font-size:.88rem;color:#35415d;font-weight:650}.date{font-size:.83rem;color:var(--muted)}
+.exp-card p{font-size:.91rem;color:var(--muted);margin:0}
+.more-exp{margin-top:17px;display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.more-exp .exp-card{min-height:0}
+.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.skill-panel{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}
+.skill-panel h3{margin:0 0 16px;font-size:1.08rem}
+.tags{display:flex;flex-wrap:wrap;gap:9px}
+.tag{background:#edf3ff;color:#315caa;border-radius:99px;padding:8px 12px;font-size:.88rem;font-weight:650}
+.language{margin-top:16px;color:var(--muted);font-size:.92rem}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.work{border-radius:17px;overflow:hidden;background:#f2f5fb;border:1px solid #e9edf5}
+.work-visual{height:178px;display:grid;place-items:center;background:linear-gradient(135deg,#d9e8ff,#f0f5ff);font-weight:850;letter-spacing:.04em;color:#2b5da9;font-size:1.08rem}
+.work:nth-child(2) .work-visual{background:linear-gradient(135deg,#eee3d8,#faf4eb);color:#75502e}
+.work:nth-child(3) .work-visual{background:linear-gradient(135deg,#e4e5f7,#f4effa);color:#625a9b}
+.work-body{padding:18px 19px 20px}.work-body h3{margin:0 0 5px;font-size:1.03rem}.work-body p{margin:0;color:var(--muted);font-size:.9rem}
+.org-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.contact-area{background:linear-gradient(120deg,#f5f8ff,#eaf2ff);padding:42px;border-radius:24px;display:flex;justify-content:space-between;align-items:center;gap:30px}
+.contact-area .section-title{margin-bottom:10px}.contact-area p{color:var(--muted);margin:0}
+.contact-links{display:flex;gap:11px;flex-wrap:wrap}.social{width:47px;height:47px;border:1px solid #9db8e6;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#234c8e;background:#ffffff90;font-size:.95rem}
+footer{text-align:center;padding:27px 0;color:#7a8499;font-size:.85rem}
+@media(max-width:800px){.wrap{width:min(100% - 34px,1120px)}nav{gap:17px}.hero{grid-template-columns:1fr .8fr;min-height:430px;padding-left:24px;padding-right:24px}.hero-photo{height:390px}.hello{font-size:1.8rem}h1{font-size:4.5rem}.about-layout{gap:25px}.exp-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){header{height:64px}.brand{font-size:1.3rem}nav{gap:12px}nav a{font-size:.78rem}.hero{display:flex;flex-direction:column-reverse;gap:0;padding:18px 20px 35px;min-height:0;text-align:left}.hero-photo{height:285px;width:100%;max-width:340px;margin:auto}.hero-copy{padding:14px 0 0;width:100%}.hello{font-size:1.55rem}h1{font-size:4.25rem}.role{font-size:.94rem}.intro{font-size:.98rem;margin:15px 0 21px}.actions .btn{padding:10px 16px;font-size:.86rem}section{padding:48px 0}.section-title{font-size:1.75rem}.about-layout{grid-template-columns:1fr;gap:24px}.quick-info{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.education-strip{align-items:flex-start;flex-direction:column}.exp-grid,.more-exp,.skills-grid,.work-grid{grid-template-columns:1fr}.exp-card{min-height:0}.work-visual{height:160px}.contact-area{padding:27px 22px;display:block}.contact-links{margin-top:22px}.contact-area .section-title{font-size:1.65rem}}
+@media(max-width:370px){nav{gap:8px}nav a{font-size:.72rem}.wrap{width:calc(100% - 28px)}h1{font-size:3.8rem}}
+</style>
 </head>
 <body>
-  <header class="wrap">
-    <a class="brand" href="#home">W<span>.</span></a>
-    <nav aria-label="Navigasi utama">
-      <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Works</a><a href="#contact">Contact</a>
-    </nav>
-  </header>
+<header class="wrap">
+  <a class="brand" href="#home" aria-label="Wildani home">W<span>.</span></a>
+  <nav aria-label="Main navigation">
+    <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#works">Works</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <div class="hello">Hi, I'm</div>
+    <h1>Wildani</h1>
+    <div class="role">Content Creator <span>·</span> Social Media</div>
+    <p class="intro">Turning ideas into meaningful stories through media, creativity, and visual communication.</p>
+    <div class="actions"><a class="btn primary" href="#about">Get to Know Me ↓</a><a class="btn" href="#works">View My Work</a></div>
+  </div>
+  <div class="hero-photo"><img src="wildani-profile.jpg" alt="Portrait of Wildani"></div>
+</section>
 
-  <main>
-    <section class="hero wrap" id="home">
-      <div>
-        <div class="eyebrow">Hello, I'm</div>
-        <h1>Wildan<span>.</span></h1>
-        <div class="role">Communication &amp; Creative Professional</div>
-        <p class="intro">Communication graduate with a Broadcasting background and experience in content production, social media, journalism, and visual storytelling.</p>
-        <div class="actions">
-          <a class="btn primary" href="#work">Explore My Work</a>
-          <a class="btn secondary" href="#contact">Get in Touch</a>
-        </div>
-      </div>
-      <div class="portrait" aria-label="Foto profil Wildan"><img src="wildan-profile-gray.jpg" alt="Foto profil Wildan"></div>
-    </section>
+<section class="wrap" id="about">
+  <div class="about-layout">
+    <div>
+      <h2 class="section-title">About Me</h2>
+      <p class="about-copy">I'm Wildani, a Communication graduate from STIKOM InterStudi, majoring in Broadcasting. I have experience in digital content production, social media management, content writing, photography, and video editing. I work on content planning, writing, photography, video editing, and social media publishing across digital platforms.</p>
+    </div>
+    <div class="quick-info">
+      <div class="info"><span class="ico">🎓</span><span>S1 Ilmu Komunikasi<br>STIKOM InterStudi</span></div>
+      <div class="info"><span class="ico">⌖</span><span>Depok, Indonesia</span></div>
+      <div class="info"><span class="ico">✉</span><a href="mailto:wildaniwildani065@gmail.com">wildaniwildani065@gmail.com</a></div>
+      <div class="info"><span class="ico">in</span><a href="https://www.linkedin.com/wlldani" target="_blank" rel="noopener">LinkedIn Profile</a></div>
+    </div>
+  </div>
+  <div class="education-strip">
+    <div><h3>Education · STIKOM InterStudi, South Jakarta</h3><p>Bachelor of Communication · Broadcasting · October 2021 – December 2025</p></div>
+    <div class="edu-score">3.86 / 4.00 GPA</div>
+  </div>
+</section>
 
-    <section class="wrap" id="about">
-      <div class="section-top"><div class="kicker">A little about me</div><h2>About Me</h2><p class="sub">A communicator who enjoys turning ideas and information into clear, engaging stories.</p></div>
-      <div class="about-grid">
-        <div class="panel">
-          <h3>My Background</h3>
-          <p>S1 Ilmu Komunikasi, konsentrasi Broadcasting. Tertarik pada proses kreatif dari riset dan perencanaan konten hingga produksi dan publikasi.</p>
-        </div>
-        <div class="panel">
-          <h3>What I Do</h3>
-          <p>Produksi konten digital, penulisan naskah dan caption, pengelolaan media sosial, fotografi, serta editing video.</p>
-          <div class="tags"><span class="tag">Content Planning</span><span class="tag">Copywriting</span><span class="tag">Photography</span><span class="tag">Video Editing</span><span class="tag">Social Media</span></div>
-        </div>
-      </div>
-    </section>
+<section class="experience wrap" id="experience">
+  <h2 class="section-title">Experience</h2>
+  <div class="exp-grid">
+    <article class="exp-card"><div class="exp-head"><div class="exp-mark">H</div><div><h3>Holopis Nusantara Media</h3><div class="position">Social Media · Content Creator</div><div class="date">Aug 2026 – Feb 2027 · MagangHub</div></div></div><p>Producing digital news content, viral video scripts, news alerts, carousels, and event coverage for a media platform.</p></article>
+    <article class="exp-card"><div class="exp-head"><div class="exp-mark">K</div><div><h3>Kopimu Project</h3><div class="position">Content Creator</div><div class="date">May 2025 – Present</div></div></div><p>Planning and producing photo, video, and carousel content for Instagram, TikTok, and Shopee Video, with an average of 18–20 posts monthly.</p></article>
+    <article class="exp-card"><div class="exp-head"><div class="exp-mark">T</div><div><h3>Tenue De Attire</h3><div class="position">Freelance · E-Commerce Live Host</div><div class="date">Apr 2025 – Jun 2026</div></div></div><p>Presenting products during live sessions, explaining product details, answering customer questions, and building audience interaction.</p></article>
+    <article class="exp-card"><div class="exp-head"><div class="exp-mark">D</div><div><h3>Duha Muslimwear</h3><div class="position">Freelance · E-Commerce Live Host</div><div class="date">Mar 2025 – Feb 2026</div></div></div><p>Hosting Ramadan sales live sessions, communicating product benefits, responding to customers, and supporting online sales activities.</p></article>
+    <article class="exp-card"><div class="exp-head"><div class="exp-mark">G</div><div><h3>Gudskul Ekosistem</h3><div class="position">Internship · Content Writer</div><div class="date">Sep 2023 – Dec 2023</div></div></div><p>Researching, writing, and editing publication content while coordinating with the team and maintaining the organization's tone of voice.</p></article>
+  </div>
+  <p class="org-note"><strong>Organizational Experience:</strong> Zepret Photography Club · Social Media Division · Nov 2021 – Jan 2025. Contributed to photography exhibitions, workshops, and creative events.</p>
+</section>
 
-    <section class="wrap" id="experience">
-      <div class="section-top"><div class="kicker">Where I've contributed</div><h2>Experience</h2></div>
-      <div class="panel">
-        <div class="job"><h3>Social Media &amp; Content Creator — Holopis</h3><div class="meta">MagangHub Kemnaker · 2026–2027</div><p>Terlibat dalam produksi konten berita digital, video viral, news alert, carousel, serta peliputan dan dokumentasi kegiatan.</p></div>
-        <div class="job"><h3>Content Creator — Kopimu Project</h3><div class="meta">Mei 2025–sekarang</div><p>Mengembangkan konten produk dan edukasi seputar kopi untuk media sosial, termasuk ide konten, caption, pengambilan gambar, dan editing.</p></div>
-        <div class="job"><h3>Content Writer — Gudskul Ekosistem</h3><div class="meta">Experience</div><p>Pengalaman penulisan konten. Detail proyek dan periode dapat ditambahkan pada pembaruan berikutnya.</p></div>
-      </div>
-    </section>
+<section class="wrap" id="skills">
+  <h2 class="section-title">Skills & Expertise</h2>
+  <div class="skills-grid">
+    <div class="skill-panel"><h3>Hard Skills</h3><div class="tags"><span class="tag">Content Planning</span><span class="tag">Content Writing</span><span class="tag">Social Media Management</span><span class="tag">Photography</span><span class="tag">Photo Editing</span><span class="tag">Video Editing</span></div></div>
+    <div class="skill-panel"><h3>Soft Skills</h3><div class="tags"><span class="tag">Communication</span><span class="tag">Public Speaking</span><span class="tag">Time Management</span><span class="tag">Creativity</span><span class="tag">Adaptability</span><span class="tag">Teamwork</span><span class="tag">Responsibility</span></div><p class="language">Languages: Indonesian (Native) · English (Basic)</p></div>
+  </div>
+</section>
 
-    <section class="wrap" id="work">
-      <div class="section-top"><div class="kicker">Selected projects</div><h2>Featured Works</h2><p class="sub">Bagian ini disiapkan untuk menampilkan karya terbaik. Ganti kotak contoh dengan thumbnail dan tautan karya asli lu.</p></div>
-      <div class="work-grid">
-        <article class="card work"><div class="thumb">NEWS &amp; JOURNALISM</div><div class="work-body"><h3>News Content</h3><p>Naskah berita, news alert, dan video jurnalistik.</p></div></article>
-        <article class="card work"><div class="thumb">SOCIAL MEDIA</div><div class="work-body"><h3>Social Media Content</h3><p>Konten produk, edukasi, dan kampanye digital.</p></div></article>
-        <article class="card work"><div class="thumb">VISUAL STORY</div><div class="work-body"><h3>Photography &amp; Video</h3><p>Dokumentasi, fotografi, dan visual storytelling.</p></div></article>
-      </div>
-    </section>
+<section class="wrap" id="works">
+  <h2 class="section-title">Featured Works</h2>
+  <div class="work-grid">
+    <article class="work"><div class="work-visual">NEWS & JOURNALISM</div><div class="work-body"><h3>News & Digital Journalism</h3><p>News alerts, viral news scripts, field coverage, and editorial video content at Holopis.</p></div></article>
+    <article class="work"><div class="work-visual">COFFEE CONTENT</div><div class="work-body"><h3>Social Media Content</h3><p>Product, educational, and trend-based content for Kopimu Project across digital platforms.</p></div></article>
+    <article class="work"><div class="work-visual">PHOTO & VIDEO</div><div class="work-body"><h3>Photography & Visual Content</h3><p>Photography, event documentation, and visual content for creative and community activities.</p></div></article>
+  </div>
+  <p class="org-note">Selected work previews can be replaced with original project images and links as the portfolio is updated.</p>
+</section>
 
-    <section class="wrap" id="contact">
-      <div class="contact">
-        <div class="kicker" style="color:#9dbaff">Let's connect</div>
-        <h2>Have a project in mind?</h2>
-        <p>Feel free to reach out for collaboration or professional opportunities.</p>
-        <div class="actions">
-          <!-- Ganti # dengan URL LinkedIn dan email lu -->
-          <a class="btn secondary" href="mailto:EMAIL-LU">Email Me</a>
-          <a class="btn" href="LINKEDIN-LU" style="color:white">LinkedIn</a>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer>© 2026 Wildan. Built with purpose.</footer>
+<section class="wrap" id="contact">
+  <div class="contact-area">
+    <div><h2 class="section-title">Let's Connect</h2><p>Feel free to reach out for collaboration and professional opportunities.</p></div>
+    <div class="contact-links">
+      <a class="social" href="mailto:wildaniwildani065@gmail.com" aria-label="Email">✉</a>
+      <a class="social" href="https://www.linkedin.com/wlldani" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>© 2026 Wildani. All rights reserved.</footer>
+<script>
+const links=[...document.querySelectorAll('nav a')];
+const sections=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));}}),{rootMargin:'-35% 0px -55% 0px'});
+sections.forEach(section=>observer.observe(section));
+</script>
 </body>
 </html>
